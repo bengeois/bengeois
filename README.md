@@ -44,8 +44,8 @@ Software Engineer & Google Developer Expert (GDE) in Cloud AI
 
 #### 📕🎙️ My recent posts
 
-- [Antigravity : de l&#39;idée à l&#39;app, de l&#39;assistance à l&#39;orchestration](https://bbourgeois.dev/talks/#talk-2026-11-27-antigravity-de-l-idee-a-l-app-de-l-assistance-a-l-orchestration) (1 week ago)
-- [Antigravity : de l&#39;idée à l&#39;app, de l&#39;assistance à l&#39;orchestration](https://bbourgeois.dev/talks/#talk-2026-11-12-antigravity-de-l-idee-a-l-app-de-l-assistance-a-l-orchestration) (3 weeks ago)
+- [Antigravity : de l&#39;idée à l&#39;app, de l&#39;assistance à l&#39;orchestration](https://bbourgeois.dev/talks/#talk-2026-11-27-antigravity-de-l-idee-a-l-app-de-l-assistance-a-l-orchestration) (2 weeks ago)
+- [Antigravity : de l&#39;idée à l&#39;app, de l&#39;assistance à l&#39;orchestration](https://bbourgeois.dev/talks/#talk-2026-11-12-antigravity-de-l-idee-a-l-app-de-l-assistance-a-l-orchestration) (4 weeks ago)
 - [Harness² : quand l&#39;agent améliore lui-même le harness qui l&#39;entoure](https://bbourgeois.dev/posts/2026/harness2-agent-self-improvement/) (1 month ago)
 - [My first talk at AWS Summit Paris: steer your code agents with Kiro](https://builder.aws.com/content/2sLUkl27XTk7Ny70OiYp89A4l4y/my-first-talk-at-aws-summit-paris-steer-your-code-agents-with-kiro) (2 months ago)
 - [Workshop Antigravity 2.0 : De la feuille blanche à la prod en 1h](https://bbourgeois.dev/talks/#talk-2026-09-14-workshop-antigravity-2-0-de-la-feuille-blanche-a-la-prod-en-1h) (2 months ago)
@@ -54,9 +54,9 @@ Software Engineer & Google Developer Expert (GDE) in Cloud AI
 
 #### 👷 Check out what I'm currently working on
 
-- [bengeois/aws-layer-duckdb-python](https://github.com/bengeois/aws-layer-duckdb-python) - 🦆 A pre-built AWS Lambda Layer containing DuckDB for Python (1 week ago)
+- [bengeois/aws-layer-duckdb-python](https://github.com/bengeois/aws-layer-duckdb-python) - 🦆 A pre-built AWS Lambda Layer containing DuckDB for Python (2 weeks ago)
 - [techtown-fr/techtown-claude-code](https://github.com/techtown-fr/techtown-claude-code) - Configuration Claude Code org-level pour tous les projets TechTown (2 months ago)
-- [techtown-fr/techtown-marketplace](https://github.com/techtown-fr/techtown-marketplace) - 🤖 TechTown Claude Code Marketplace — plugins pour les collaborateurs (2 months ago)
+- [techtown-fr/techtown-marketplace](https://github.com/techtown-fr/techtown-marketplace) - 🤖 TechTown Claude Code Marketplace — plugins pour les collaborateurs (3 months ago)
 - [techtown-fr/.github](https://github.com/techtown-fr/.github) - Welcome to TechTown (3 months ago)
 - [techtown-fr/quiztown](https://github.com/techtown-fr/quiztown) (4 months ago)
 
@@ -64,9 +64,9 @@ Software Engineer & Google Developer Expert (GDE) in Cloud AI
 
 #### 🔭 Latest releases I've contributed to
 
-- [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk) ([harness-python/v0.7.0](https://github.com/strands-agents/harness-sdk/releases/tag/harness-python/v0.7.0), 1 day ago) - Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python &amp; TypeScript - any model, any cloud.
+- [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk) ([harness-cli/v0.7.0](https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli/v0.7.0), 1 week ago) - Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python &amp; TypeScript - any model, any cloud.
 - [rossjrw/pr-preview-action](https://github.com/rossjrw/pr-preview-action) ([v1.8.2](https://github.com/rossjrw/pr-preview-action/releases/tag/v1.8.2), 1 month ago) - GitHub Action that deploys a pull request preview to GitHub Pages, similar to Vercel and Netlify, and cleans up after itself.
-- [techtown-fr/quiztown](https://github.com/techtown-fr/quiztown) ([1.0.0](https://github.com/techtown-fr/quiztown/releases/tag/1.0.0), 9 months ago)
+- [techtown-fr/quiztown](https://github.com/techtown-fr/quiztown) ([1.0.0](https://github.com/techtown-fr/quiztown/releases/tag/1.0.0), 10 months ago)
 - [Gudsfile/tracksy](https://github.com/Gudsfile/tracksy) ([v0.3.0](https://github.com/Gudsfile/tracksy/releases/tag/v0.3.0), 1 year ago) - 👀 tracksy - Visualize your music data
 - [zenika-open-source/oss.zenika.com](https://github.com/zenika-open-source/oss.zenika.com) ([2.0.1](https://github.com/zenika-open-source/oss.zenika.com/releases/tag/2.0.1), 1 year ago) - Website to display awesome insights about organization open source activity
 
